@@ -229,18 +229,20 @@ The Util object
 The [Addon.data](#addondata--object) object
 ### `Util.run :: Runner`
 The [Addon.run](#addonrun--runner) object
+### `Util.disable :: function()`
+Disables the addon. Automatically runs [Util.removeAllEvents]() and [Runner.stop]
 ### `Util.log :: function(message :: any)`
 Logs a message to the console with the addon's name prepended.
 ### `Util.warn :: function(message :: any)`
 Warns a message to the console with the addon's name prepended.
 ### `Util.error :: function(message :: any)`
 Errors a message to the console with the addon's name prepended.
-### `Util.addEvent :: function(id :: string, event :: RBXScriptConnection) => nil`
+### `Util.addEvent :: function(id :: string, event :: RBXScriptConnection)`
 Used for safely registering addon-only events
 ### `Util.removeEvent :: function(id :: string) => RBXScriptConnection|nil`
 Removes an addon-only event and returns it
 ### `Util.removeAllEvents :: function() => nil`
-Removes all of the addon-only events. Automatically runs with [Runner.stop](#runnerstop--function).
+Removes all of the addon-only events.
 
 ## Help Out
 Do you feel like something is missing, or just want to help out? Create an issue/pull request!

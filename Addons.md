@@ -89,6 +89,13 @@ return {
 }
 ```
 
+When your Addon gets accepted, a `github` parameter will be automatically added for updating, just like so:
+
+```lua
+-- Everything must be in the return {...}
+github = "https://raw.githubusercontent.com/Gabe616/OCPlus/main/addons/example.lua"
+```
+
 To add settings, add the `settings` table to the return function:
 
 ```lua

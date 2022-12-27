@@ -14,6 +14,7 @@ return {
     description = "A very cool addon which does absolutely nothing.",
     version = 1.0,
     author = 304346361,
+    github = "https://raw.githubusercontent.com/Gabe616/OCPlus/main/addons/example.lua",
     settings = {
         {
             name = "Be Cool",
@@ -93,7 +94,7 @@ When your Addon gets accepted, a `github` parameter will be automatically added 
 
 ```lua
 -- Everything must be in the return {...}
-github = "https://raw.githubusercontent.com/Gabe616/OCPlus/main/addons/example.lua"
+github = "https://raw.githubusercontent.com/Gabe616/OCPlus/main/addons/helloworld.lua"
 ```
 
 To add settings, add the `settings` table to the return function:

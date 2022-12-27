@@ -1,41 +1,10 @@
-# OCPlus Addons
-User-generated addons for OCPlus! (Fire will rewrite this later to look better)  
-Check out [example.lua](https://github.com/Gabe616/OCPlus/blob/main/addons/example.lua) for an example of an addon.
+> This page is incomplete
 
-## Reference
-- [How To Submit](#how-to-submit)
-- [Addon Documentation](#Addon-documentation)
-    - [Addon](#addon--object)
-    - [Addon.title](#addontitle--string)
-    - [Addon.description](#addondescription--string)
-    - [Addon.version](#addonversion--float)
-    - [Addon.author](#addonauthor--int)
-    - [Addon.settings](#addonsettings--dictionary)
-        - [Setting](#setting--object)
-        - [Setting.name](#settingname--string)
-        - [Setting.id](#settingid--string)
-        - [Setting.type](#settingtype--string)
-        - [Setting.description](#settingdescription--string)
-        - [Setting.choose?](#settingchoose--string)
-    - [Addon.data](#addondata--dictionary)
-    - [Addon.run](#addonrun--runner)
-        - [Runner](#runner--object)
-        - [Runner.start](#runnerstart--function)
-        - [Runner.update](#runnerupdate--function)
-        - [Runner.stop](#runnerstop--function)
-    - [Util](#util--object)
-    - [Util.data](#utildata--object)
-    - [Util.run](#utilrun--runner)
-    - [Util.log](#utillog--functionmessage--any)
-    - [Util.warn](#utilwarn--functionmessage--any)
-    - [Util.error](#utilerror--functionmessage--any)
-    - [Util.addEvent](#utiladdevent--functionid--string-event--rbxscriptconnection--nil)
-    - [Util.removeEvent](#utilremoveevent--functionid--string--rbxscriptconnectionnil)
-    - [Util.removeAllEvents](#utilremoveallevents--function--nil)
-- [Help Out](#help-out)
+<h1 align="center">Addons</h1>
+<p align="center">OC+ provides an API for users to create custom addons. This page documents how to use such API and example usecases.</p>
 
-## How To Submit
-Currently, there is no way to submit an addon.
+# Usecases
+[example.lua](https://github.com/Gabe616/OCPlus/blob/main/addons/example.lua)
 
 ## Addon Documentation
 ### `Addon :: object`

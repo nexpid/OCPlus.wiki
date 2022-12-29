@@ -249,5 +249,8 @@ Removes an addon-only event and returns it
 ### `Util.removeAllEvents :: function() => nil`
 Removes all of the addon-only events.
 
+## Testing Addons
+If you want to test your Addon, simply navigate to your executor's `workspace` folder. There, you will find a folder called `ocplus`. If there isn't such folder, execute the OC+ script and look again. Then, navigate to `ocplus/addons` and create a file called `YOUR_ADDON.lua` and paste your addon into it.
+
 ## Help Out
 Do you feel like something is missing, or just want to help out? Create an issue/pull request!

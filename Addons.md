@@ -232,13 +232,15 @@ The Util object
 The [Addon.data](#addondata--object) object
 ### `Util.run :: Runner`
 The [Addon.run](#addonrun--runner) object
+### `Util.canInteract :: boolean`
+Whether the player can enable/disable the addon or change a setting.
 ### `Util.disable :: function()`
 Disables the addon. Automatically runs [Util.removeAllEvents](#utilremoveallevents--function--nil) and [Runner.stop](#runnerstop--function)
-### `Util.log :: function(message :: any)`
+### `Util.log :: function(message :: any, source :: string)`
 Logs a message to the console with the addon's name prepended.
-### `Util.warn :: function(message :: any)`
+### `Util.warn :: function(message :: any, source :: string)`
 Warns a message to the console with the addon's name prepended.
-### `Util.error :: function(message :: any)`
+### `Util.error :: function(message :: any, source :: string)`
 Errors a message to the console with the addon's name prepended.
 ### `Util.addEvent :: function(id :: string, event :: RBXScriptConnection)`
 Used for safely registering addon-only events

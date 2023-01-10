@@ -16,6 +16,7 @@ return {
     version = 1.0,
     author = 304346361,
     github = "https://raw.githubusercontent.com/Gabe616/OCPlus/main/addons/example.lua",
+    icon = "11176073563",
     settings = {
         {
             name = "Be Cool",
@@ -183,6 +184,10 @@ The Addon's description
 The Addon's version
 ### `Addon.author :: int`
 The Addon's author user ID
+### `Addon.github :: string`
+Link to a raw github URL to your Addon
+### `Addon.icon :: string`
+ID of an image used as the icon of the Addon
 ### `Addon.settings :: Setting[]`
 Array of Setting objects  
 ​  

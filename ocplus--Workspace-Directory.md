@@ -10,6 +10,9 @@ Currently unused, was supposed to be used for a cool feature. Coming soon™; or
 ## /ocplus/images
 Mainly used for easter eggs hidden in the script.
 
+## /ocplus/other
+Other custom assets used in the script.
+
 ## /ocplus/settings
 A folder which contains all of the settings that OC+ stores. Aka:
 - `addons.json` - stores settings for addons

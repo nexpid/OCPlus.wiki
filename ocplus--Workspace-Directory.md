@@ -17,6 +17,7 @@ Other custom assets used in the script.
 A folder which contains all of the settings that OC+ stores. Aka:
 - `addons.json` - stores settings for addons
 - `keybinds.json` - stores settings for keybinds
+- `palettes.json` - stores settings for color palettes
 
 ## /ocplus/sounds
 Mainly used for easter eggs hidden in the script.

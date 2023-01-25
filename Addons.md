@@ -190,7 +190,9 @@ Link to a raw github URL to your Addon
 ID of an image used as the icon of the Addon
 ### `Addon.settings :: Setting[]`
 Array of Setting objects  
-​  
+​
+---
+
 #### `Setting :: object`
 The Setting object
 #### `Setting.name :: string`
@@ -199,17 +201,30 @@ Visual name of the setting
 Hidden ID of the setting
 #### `Setting.type :: string`
 The type of the setting
+Can be:
+- `toggle` — checkbox
+- `choose` — dropdown
+- `string` — text
+- `number` — number
+#### `Setting.minVal :: number`
+If [Setting.type](#settingtype--string) is set to `number`, then it's the minimum value; otherwise it's the minimum length for `string`
+#### `Setting.maxVal :: number`
+If [Setting.type](#settingtype--string) is set to `number`, then it's the maximum value; otherwise it's the maximum length for `string`
 #### `Setting.description :: string`
 The description of the setting
 #### `Setting.choose? :: string?`
 Available options for the setting.  
 (Only used for the setting type `choose`)  
-​  
+​
+---
+
 ### `Addon.data :: object`
 An object of the Addon's save data (must be JSON friendly!)
 ### `Addon.run :: Runner`
 Dictionary containing the Addon's runner functions  
-​  
+​
+---
+
 #### `Runner :: object`
 The Runner object. All runner functions are surrounded by `pcall()` and errors logged with `Util.error`.
 #### `Runner.start :: function`
@@ -225,12 +240,14 @@ Passed arguments:
 (optional) The function that gets ran when a key is pressed.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object
-- **input** — The InputObject
+- **input** — The [InputObject](https://create.roblox.com/docs/reference/engine/classes/InputObject)
 #### `Runner.stop :: function`
 The function that gets ran when the addon is disabled or the script is reloaded. This function is not required, but will throw a warning if not provided.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object  
-​  
+
+---
+
 ### `Util :: object`
 The Util object
 ### `Util.data :: object`

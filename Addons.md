@@ -189,7 +189,7 @@ Link to a raw github URL to your Addon
 ### `Addon.icon :: string`
 ID of an image used as the icon of the Addon
 ### `Addon.settings :: Setting[]`
-Array of Setting objects  
+Array of Setting objects
 ​  
 ---
   
@@ -214,14 +214,14 @@ If [Setting.type](#settingtype--string) is set to `number`, then it's the maximu
 The description of the setting
 #### `Setting.choose? :: string?`
 Available options for the setting.  
-(Only used for the setting type `choose`)  
+(Only used for the setting type `choose`)
 ​  
 ---
   
 ### `Addon.data :: object`
 An object of the Addon's save data (must be JSON friendly!)
 ### `Addon.run :: Runner`
-Dictionary containing the Addon's runner functions  
+Dictionary containing the Addon's runner functions
 ​  
 ---
   
@@ -244,7 +244,7 @@ Passed arguments:
 #### `Runner.stop :: function`
 The function that gets ran when the addon is disabled or the script is reloaded. This function is not required, but will throw a warning if not provided.  
 Passed arguments:
-- **[Util](#util--object)** — The Addon's Util object  
+- **[Util](#util--object)** — The Addon's Util object
   
 ---
   

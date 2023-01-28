@@ -209,8 +209,10 @@ Can be:
 - `keybind` — keybind
 #### `Setting.minVal :: ?number`
 (optional) If [Setting.type](#settingtype--string) is set to `number`, then it's the minimum value; otherwise it's the minimum length for `string`
+Defaults to 0 for `string` and -999999999 for `number`.
 #### `Setting.maxVal :: ?number`
 (optional) If [Setting.type](#settingtype--string) is set to `number`, then it's the maximum value; otherwise it's the maximum length for `string`
+Defaults to 999999999 for `string` and 999999999 for `number`.
 #### `Setting.description :: string`
 The description of the setting
 #### `Setting.choose? :: ?string`

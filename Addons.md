@@ -206,6 +206,7 @@ Can be:
 - `choose` — dropdown
 - `string` — text
 - `number` — number
+- `keybind` — keybind
 #### `Setting.minVal :: number`
 If [Setting.type](#settingtype--string) is set to `number`, then it's the minimum value; otherwise it's the minimum length for `string`
 #### `Setting.maxVal :: number`

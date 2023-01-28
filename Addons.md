@@ -186,8 +186,8 @@ The Addon's version
 The Addon's author user ID
 ### `Addon.github :: string`
 Link to a raw github URL to your Addon
-### `Addon.icon :: string`
-ID of an image used as the icon of the Addon
+### `Addon.icon :: ?string`
+(optional) ID of an image used as the icon of the Addon
 ### `Addon.settings :: Setting[]`
 Array of Setting objects
 
@@ -207,14 +207,14 @@ Can be:
 - `string` — text
 - `number` — number
 - `keybind` — keybind
-#### `Setting.minVal :: number`
-If [Setting.type](#settingtype--string) is set to `number`, then it's the minimum value; otherwise it's the minimum length for `string`
-#### `Setting.maxVal :: number`
-If [Setting.type](#settingtype--string) is set to `number`, then it's the maximum value; otherwise it's the maximum length for `string`
+#### `Setting.minVal :: ?number`
+(optional) If [Setting.type](#settingtype--string) is set to `number`, then it's the minimum value; otherwise it's the minimum length for `string`
+#### `Setting.maxVal :: ?number`
+(optional) If [Setting.type](#settingtype--string) is set to `number`, then it's the maximum value; otherwise it's the maximum length for `string`
 #### `Setting.description :: string`
 The description of the setting
-#### `Setting.choose? :: string?`
-Available options for the setting.  
+#### `Setting.choose? :: ?string`
+(optional) Available options for the setting.  
 (Only used for the setting type `choose`)
 
 ---
@@ -232,12 +232,12 @@ The Runner object. All runner functions are surrounded by `pcall()` and errors l
 The function that gets ran when the addon is enabled. This function is not required, but will throw a warning if not provided.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object
-#### `Runner.update? :: function`
+#### `Runner.update :: ?function`
 (optional) The function that gets ran when a setting is changed.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object
 - **key** — The Setting's ID that was changed.
-#### `Runner.input? :: function`
+#### `Runner.input :: ?function`
 (optional) The function that gets ran when a key is pressed.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object

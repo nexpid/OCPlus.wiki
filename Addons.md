@@ -4,7 +4,7 @@
 
 ## Examples
 
-### Hello World Addon
+### [Cool Example Addon](https://github.com/Gabe616/OCPlus/blob/main/addons/coolexample.lua)
 
 ```lua
 local RS = game:GetService("RunService")
@@ -55,7 +55,7 @@ return {
         end,
         update = function(Util, key)
             if key then -- Called by addon manager
-                Util.log(("%s has been changed to %s!"):format(key, Util.data[key]))
+                Util.log(("%s has been changed to %s!"):format(key, tostring(Util.data[key])))
             end
 
             Util.removeEvent("coolness") -- Unregisters the coolness event

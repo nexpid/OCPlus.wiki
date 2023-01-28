@@ -190,9 +190,9 @@ Link to a raw github URL to your Addon
 ID of an image used as the icon of the Addon
 ### `Addon.settings :: Setting[]`
 Array of Setting objects
-​  
+
 ---
-  
+
 #### `Setting :: object`
 The Setting object
 #### `Setting.name :: string`
@@ -215,16 +215,16 @@ The description of the setting
 #### `Setting.choose? :: string?`
 Available options for the setting.  
 (Only used for the setting type `choose`)
-​  
+
 ---
-  
+
 ### `Addon.data :: object`
 An object of the Addon's save data (must be JSON friendly!)
 ### `Addon.run :: Runner`
 Dictionary containing the Addon's runner functions
-​  
+
 ---
-  
+
 #### `Runner :: object`
 The Runner object. All runner functions are surrounded by `pcall()` and errors logged with `Util.error`.
 #### `Runner.start :: function`
@@ -245,9 +245,9 @@ Passed arguments:
 The function that gets ran when the addon is disabled or the script is reloaded. This function is not required, but will throw a warning if not provided.  
 Passed arguments:
 - **[Util](#util--object)** — The Addon's Util object
-  
+
 ---
-  
+
 ### `Util :: object`
 The Util object
 ### `Util.data :: object`
